@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Source Sans pro', sans-serif;
+    width: 100%;
+}
+
+
+/* Seção topo inicio */
+header {
+    background-color: #04c4ce;
+    width: 100%;
+}
+
+.container-principal {
+    max-width: 1024px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.topo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.links-topo {
+    margin-left: 15px;
+    padding: 10px;
+}
+
+.links-topo>a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 40px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.links-topo>a:hover {
+    color: #04534f;
+    transition: 1s;
+}
+
+/* Seção topo fim */
+
+/* Seçao nossas especialidade inicio */
+.nossas-especialidade {
+    flex-direction: column;
+    padding: 30px 0;
+    gap: 25px;
+}
+
+.nossas-especialidade-link {
+    font-weight: 600;
+    text-decoration: none;
+    margin-right: 25px;
+    color: #0000008c;
+    font-size: 20px;
+    border-bottom: 2px solid #04c4ce;
+    transition: 1s;
+}
+
+.nossas-especialidade-link:hover {
+    color: #0c6c74;
+    transition: 1s;
+}
+
+.nossas-especialidade>h1 {
+    color: #0000008c;
+}
+
+/* Seçao nossas especialidade fim */
+
+/* Seção especialidade inicio */
+.especialidade {
+    flex-direction: column;
+}
+
+.especialidade-info {
+    margin: 35px 0 25px;
+    padding: 15px 0 0 0;
+    text-align: center;
+    width: 554px;
+}
+
+.especialidade-info>h2 {
+    margin-bottom: 20px;
+    color: #0000008c;
+}
+
+.especialidade-info>p {
+    color: #0000008c;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.especialidade-conteudo {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.especialidade-conteudo>figure {
+    height: 270px;
+}
+
+.especialidade-conteudo-imagem {
+    width: 400px;
+    height: 270px;
+}
+
+.tabela {
+    width: 100%;
+    height: 270px;
+    border-collapse: collapse;
+}
+
+.tabela-cabecalho {
+    background-color: #04c4ce;
+}
+
+.tabela-cabecalho>tr>th {
+    color: #fff;
+    padding: 10px;
+    font-size: 20px;
+    text-align: justify;
+}
+
+.tabela-conteudo>tr:nth-child(odd) {
+    background-color: #cccccc;
+}
+
+.tabela-conteudo>tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+.tabela-conteudo>tr>td {
+    padding: 0 0 0 10px;
+    color: #0000008c;
+    font-size: 16px;
+    font-weight: 700;
+}
+/* Seção especialidades fim */
+
+/* Seção Rodape inicio */
+.rodape {
+    background-color: #0c6c74;
+    width: 100%;
+    margin-top: 50px;
+    text-align: center;
+    padding: 15px;
+}
+
+.rodape>figure>img {
+    width: 150px;
+}
+
+.rodape>p {
+    color: #fff;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Seção Rodape fim */
+
+@media (min-width: 320px) and (max-width: 428px) {
+     .topo__imagem {
+        width: 150px;
+    }
+
+    .links-topo {
+        margin: 0;
+        align-items: center;
+        flex-direction: row;
+        display: flex;
+        border-top: 1px solid #0c6c74;
+        width: 90%;
+        justify-content: space-between;
+    }
+
+    .links-topo>a {
+        margin: 0 20px;
+        font-size: 18px;
+        margin: 0;
+    }
+
+    .conteudo {
+        height: 200px;
+    }
+
+
+     /* Seção nossas especialidades inicio */
+    .nossas-especialidade{
+        padding: 0;
+    }
+    .nossas-especialidade>nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 10px;
+        max-width: 350px;
+    }
+    .nossas-especialidade-link {
+        font-size: 16px;
+        margin: 0 auto;
+        padding: 10px 0;
+    }
+    .nossas-especialidade>h1 {
+        font-size: 20px;
+    }
+    /* Seção nossas especialidades fim */
+
+
+    .especialidade-info {
+        max-width: 395px;
+        margin: 0 0 25px;
+    }
+
+    .especialidade-info>p {
+        font-size: 15px;
+        padding: 13px;
+    }
+
+    .especialidade-conteudo-imagem {
+        display: none;
+    }
+
+    .especialidade-conteudo {
+        max-width: 423px;
+    }
+}
+
+@media (min-width: 568px) and (max-width: 768px) {
+    .especialidade-conteudo-imagem {
+        display: none;
+    }
+
+    .especialidade-conteudo {
+        max-width: 740px;
+        padding: 0 20px;
+    }
+}
+
+@media (min-width: 780px) {
+    .especialidade {
+        padding: 0 30px;
+    }
+}
